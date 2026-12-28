@@ -1,0 +1,14 @@
+WLV-01 Plugin SDK
+Copyright 2026 Camera Hacks by Malcolm Jay
+
+This repository is licensed under the Apache License, Version 2.0
+(see LICENSE).
+
+The licence covers the files in this repository only, including
+sdk/wlv_host.py and sdk/wlv_zipcheck.py, which are plugin-support code taken
+from the WLV-01 camera software and released here for plugin development.
+
+The WLV-01 core camera application is separate, proprietary software. It is
+not part of this repository and is not licensed under the Apache License.
+It is available only through the Camera Hacks Customer Portal:
+https://www.camerahacks.co/downloads

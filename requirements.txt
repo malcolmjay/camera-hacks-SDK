@@ -1,0 +1,10 @@
+# What wlvsdk.py needs on your computer (Python 3.10 or newer; the camera runs 3.11).
+# Up to Python 3.12 these are the camera's own versions: Raspberry Pi OS
+# Bookworm ships numpy 1.24 and OpenCV 4.6 (or the 4.10 headless build the
+# camera installs).
+numpy>=1.23.5,<2; python_version < "3.13"
+opencv-python-headless>=4.6,<4.11; python_version < "3.13"
+# numpy 1 does not exist for Python 3.13 and newer. The kit works there with
+# numpy 2, but code that uses numpy-2-only calls would fail on the camera.
+numpy>=2.1; python_version >= "3.13"
+opencv-python-headless>=4.11,<5; python_version >= "3.13"
